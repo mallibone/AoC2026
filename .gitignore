@@ -1,0 +1,7 @@
+bin/
+obj/
+.ionide/
+.vscode/
+.DS_Store
+# Puzzle inputs should not be published (AoC author's request)
+Input/
